@@ -60,6 +60,12 @@ a{color:var(--azul)}
 .numeros small{display:block;color:var(--cinza);font-size:.85rem}
 .numeros strong{font-weight:600}
 
+/* ===== PROJETOS DESENVOLVIDOS (início) ===== */
+.destaques{display:grid;grid-template-columns:1fr 1.8fr;gap:1.2rem;margin-top:1rem}
+.destaque{margin:0;background:var(--branco);border:1px solid var(--linha);border-top:4px solid var(--laranja)}
+.destaque img{display:block;width:100%;height:260px;object-fit:cover}
+.destaque figcaption{padding:.8rem 1rem;font:600 1.25rem var(--titulo);color:var(--azul)}
+
 /* ===== SOBRE ===== */
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
 .cartao{background:var(--branco);border:1px solid var(--linha);border-top:4px solid var(--laranja);padding:1.3rem}
@@ -112,6 +118,7 @@ footer .bandeira{width:32px;height:auto;box-shadow:0 0 0 1px rgba(255,255,255,.3
 @media (max-width:560px){footer span{order:3;flex-basis:100%}}
 
 @media (max-width:700px){
-  .duas{grid-template-columns:1fr}
+  .duas,.destaques{grid-template-columns:1fr}
+  .destaque img{height:220px}
   .hero .logo-grande{width:280px;right:-60px}
 }
