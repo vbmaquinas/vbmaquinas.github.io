@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Victor Batista | VB Máquinas</title>
+  <meta name="description" content="Victor Batista, engenheiro mecânico: projetos de máquinas, detalhamento técnico e manuais.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOPO COM ABAS: o atributo aria-controls aponta para o id do painel que a aba abre -->
+<header class="topo">
+  <div class="container">
+    <div class="marca"><img src="imagens/logo-circulo.png" alt="Logo VB Máquinas">VB Máquinas</div>
+    <div class="abas" role="tablist">
+      <button role="tab" aria-controls="inicio" aria-selected="true">Início</button>
+      <button role="tab" aria-controls="sobre" aria-selected="false">Sobre</button>
+      <button role="tab" aria-controls="trabalhos" aria-selected="false">Trabalhos</button>
+      <button role="tab" aria-controls="blog" aria-selected="false">Blog</button>
+      <button role="tab" aria-controls="contato" aria-selected="false">Contato</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- INÍCIO -->
+<div class="painel ativo" id="inicio" role="tabpanel" style="padding-top:0">
+  <div class="hero">
+    <div class="container">
+      <div>
+        <h1>Do conceito à peça <span>fabricável</span></h1>
+        <p>Sou Victor Batista, engenheiro mecânico. Desenvolvo projetos de máquinas, detalhamento técnico e manuais, sempre com foco no que realmente pode ser fabricado.</p>
+        <div class="botoes">
+          <button class="botao" data-ir="trabalhos">Ver trabalhos</button>
+          <button class="botao vazado" data-ir="contato">Fale comigo</button>
+        </div>
+      </div>
+      <img class="logo-grande" src="imagens/logo-circulo.png" alt="Logo VB Máquinas">
+    </div>
+  </div>
+  <div class="container">
+    <div class="numeros">
+      <div><small>Formação</small><strong>Eng. Mecânica, UNIARP</strong></div>
+      <div><small>Atuação</small><strong>Engenharia de Produto</strong></div>
+      <div><small>Softwares</small><strong>Solid Edge, Inventor, AutoCAD</strong></div>
+      <div><small>Local</small><strong>Santa Catarina, Brasil</strong></div>
+    </div>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<div class="painel" id="sobre" role="tabpanel">
+  <div class="container">
+    <h2>Sobre mim</h2>
+    <div class="duas">
+      <div>
+        <p>Sou engenheiro mecânico formado pela UNIARP (2021 a 2025) e atuo em projetos de máquinas, com foco em peças, componentes mecânicos, estruturas metálicas e documentação técnica.</p>
+        <p>Gosto de entender como as coisas funcionam e transformar uma ideia em um projeto que realmente possa ser fabricado, com uma solução prática e coerente com a realidade da fábrica.</p>
+        <h3>O que faço no dia a dia</h3>
+        <ul>
+          <li>Modelagem 3D e detalhamento de máquinas e componentes;</li>
+          <li>Validação de montagens: interferências, encaixes e tolerâncias;</li>
+          <li>Listas de componentes, procedimentos de montagem e manuais;</li>
+          <li>Inspeção dimensional e suporte à produção no chão de fábrica.</li>
+        </ul>
+      </div>
+      <div class="cartao">
+        <h3>Habilidades</h3>
+        <!-- Para mudar o nível, altere o width (em %) -->
+        <div class="barra"><span>Solid Edge</span><i><b style="width:90%"></b></i></div>
+        <div class="barra"><span>Autodesk Inventor</span><i><b style="width:85%"></b></i></div>
+        <div class="barra"><span>AutoCAD</span><i><b style="width:80%"></b></i></div>
+        <div class="barra"><span>Conjuntos soldados e chapa metálica</span><i><b style="width:85%"></b></i></div>
+        <div class="barra"><span>Excel avançado</span><i><b style="width:80%"></b></i></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TRABALHOS
+     Para usar uma foto: troque o <div class="imagem">...</div> por
+     <div class="imagem"><img src="imagens/minha-foto.jpg" alt="Descrição"></div> -->
+<div class="painel" id="trabalhos" role="tabpanel">
+  <div class="container">
+    <h2>Trabalhos</h2>
+    <p>Clique em um projeto para ver os detalhes. Os três abaixo são exemplos para você substituir.</p>
+    <div class="filtros">
+      <button aria-pressed="true" data-filtro="todos">Todos</button>
+      <button aria-pressed="false" data-filtro="soldados">Conjuntos soldados</button>
+      <button aria-pressed="false" data-filtro="chapa">Chapa metálica</button>
+      <button aria-pressed="false" data-filtro="manuais">Manuais</button>
+    </div>
+    <div class="grade">
+      <button class="projeto" data-cat="soldados" data-detalhe="Modelagem 3D do conjunto, detalhamento de cada peça, lista de componentes e validação da montagem. Descreva aqui o desafio e o resultado.">
+        <div class="imagem"><img src="imagens/estrutura-metalica.jpg" alt="Estrutura metálica soldada"></div>
+        <div class="texto"><span class="tag">Conjunto soldado</span><h3>Estrutura metálica</h3><p>Projeto e detalhamento para fabricação e montagem.</p></div>
+      </button>
+      <button class="projeto" data-cat="chapa" data-detalhe="Peças em chapa com desenho planificado, dobras e tolerâncias. Descreva aqui o que foi desenvolvido e as soluções adotadas.">
+        <div class="imagem"><img src="imagens/chapa-metalica.jpg" alt="Corte de chapa metálica em máquina industrial" style="object-position:center 70%"></div>
+        <div class="texto"><span class="tag">Chapa metálica</span><h3>Componentes em sheet metal</h3><p>Peças dobradas, com planificação e cotas de fabricação.</p></div>
+      </button>
+      <button class="projeto" data-cat="manuais" data-detalhe="Manual com procedimentos de montagem, operação e manutenção, padronizando a informação para quem monta e para quem usa a máquina.">
+        <div class="imagem"><img src="imagens/desenho-tecnico.jpg" alt="Desenhos técnicos de engenharia mecânica"></div>
+        <div class="texto"><span class="tag">Manual</span><h3>Manual técnico de máquina</h3><p>Instruções de montagem, operação e manutenção.</p></div>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Janela que abre ao clicar em um projeto -->
+<dialog id="janela">
+  <div class="corpo">
+    <button class="fechar" aria-label="Fechar">×</button>
+    <div class="imagem" id="j-img" style="margin-bottom:1rem"></div>
+    <h3 id="j-titulo"></h3>
+    <p id="j-texto"></p>
+  </div>
+</dialog>
+
+<!-- BLOG: para novo post, copie um bloco <details class="post"> e edite -->
+<div class="painel" id="blog" role="tabpanel">
+  <div class="container">
+    <h2>Blog</h2>
+    <p>Clique em um título para ler.</p>
+
+    <details class="post">
+      <summary>Por que valido a montagem em 3D antes de fabricar<small>26 de novembro de 2026</small></summary>
+      <div class="conteudo">
+        <p>Uma peça pode estar perfeita no desenho e, mesmo assim, não montar na fábrica. Por isso, antes de liberar um projeto, eu monto o conjunto inteiro em 3D e confiro como as peças se encaixam.</p>
+        <p>Nessa etapa eu procuro:</p>
+        <ul>
+          <li>Interferências entre peças, que só aparecem quando tudo está junto;</li>
+          <li>Encaixes e folgas que podem travar a montagem;</li>
+          <li>Tolerâncias que não combinam entre componentes;</li>
+          <li>Espaço para ferramentas e para a mão de quem vai montar.</li>
+        </ul>
+        <p>Corrigir um problema no computador custa minutos. Corrigir depois que a peça foi cortada, soldada ou pintada custa material, tempo e prazo. Por isso, validar em 3D é uma das etapas mais baratas e mais úteis de um projeto.</p>
+      </div>
+    </details>
+
+    <details class="post">
+      <summary>O que um bom desenho técnico precisa ter<small>26 de novembro de 2026</small></summary>
+      <div class="conteudo">
+        <p>O desenho técnico é a conversa entre quem projeta e quem fabrica. Se ele deixa dúvida, alguém vai ter que adivinhar, e adivinhar na fábrica costuma dar retrabalho.</p>
+        <p>Para mim, um bom desenho precisa de:</p>
+        <ul>
+          <li>Cotas claras e completas, sem obrigar ninguém a fazer conta;</li>
+          <li>Vistas e cortes suficientes para entender a peça, sem excesso;</li>
+          <li>Tolerâncias e acabamentos indicados onde realmente importam;</li>
+          <li>Material, quantidade e identificação da peça no carimbo;</li>
+          <li>Coerência com o processo: a peça precisa poder ser fabricada na prática.</li>
+        </ul>
+        <p>No fim, o teste é simples: se uma pessoa que nunca viu o projeto consegue fabricar a peça só com o desenho, ele está bom.</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- CONTATO: só pelo LinkedIn -->
+<div class="painel" id="contato" role="tabpanel">
+  <div class="container">
+    <h2>Contato</h2>
+    <div class="cartao" style="max-width:560px">
+      <p style="margin-top:0">Quer conversar sobre um projeto, uma parceria ou uma oportunidade? Entre em contato comigo pelo LinkedIn.</p>
+      <div class="botoes"><a class="botao" href="https://linkedin.com/in/victor-batista07" target="_blank" rel="noopener">Abrir meu LinkedIn</a></div>
+      <p style="margin:1rem 0 0;font-size:.95rem;color:var(--cinza)">Endereço do meu perfil: <a href="https://linkedin.com/in/victor-batista07" target="_blank" rel="noopener">linkedin.com/in/victor-batista07</a></p>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer><svg class="bandeira" viewBox="0 0 28 20" role="img" aria-label="Bandeira de Santa Catarina"><rect width="28" height="20" fill="#d52b1e"/><rect y="6.67" width="28" height="6.66" fill="#fff"/><polygon points="14,1.5 25,10 14,18.5 3,10" fill="#6cbf4b"/><circle cx="14" cy="10" r="2.6" fill="#f4c20d" stroke="#c0392b" stroke-width=".8"/></svg><span>© 2026 Victor H. Alves Batista · VB Máquinas · Santa Catarina, Brasil</span><div class="bandeiras-dir"><svg class="bandeira" viewBox="0 0 28 20" role="img" aria-label="Bandeira do Brasil"><rect width="28" height="20" fill="#009c3b"/><polygon points="14,1.8 26,10 14,18.2 2,10" fill="#ffdf00"/><circle cx="14" cy="10" r="4.6" fill="#002776"/><path d="M9.6 9 Q14 7.4 18.4 11" stroke="#fff" stroke-width="1" fill="none"/></svg><svg class="bandeira" viewBox="0 0 28 20" role="img" aria-label="Bandeira da Espanha"><rect width="28" height="20" fill="#aa151b"/><rect y="5" width="28" height="10" fill="#f1bf00"/></svg><svg class="bandeira" viewBox="0 0 28 20" role="img" aria-label="Bandeira dos Estados Unidos"><rect width="28" height="20" fill="#fff"/><rect y="0.00" width="28" height="1.54" fill="#b22234"/><rect y="3.08" width="28" height="1.54" fill="#b22234"/><rect y="6.15" width="28" height="1.54" fill="#b22234"/><rect y="9.23" width="28" height="1.54" fill="#b22234"/><rect y="12.31" width="28" height="1.54" fill="#b22234"/><rect y="15.38" width="28" height="1.54" fill="#b22234"/><rect y="18.46" width="28" height="1.54" fill="#b22234"/><rect width="12.4" height="10.77" fill="#3c3b6e"/><circle cx="2.2" cy="2.5" r=".6" fill="#fff"/><circle cx="4.8" cy="2.5" r=".6" fill="#fff"/><circle cx="7.4" cy="2.5" r=".6" fill="#fff"/><circle cx="10" cy="2.5" r=".6" fill="#fff"/><circle cx="2.2" cy="5.2" r=".6" fill="#fff"/><circle cx="4.8" cy="5.2" r=".6" fill="#fff"/><circle cx="7.4" cy="5.2" r=".6" fill="#fff"/><circle cx="10" cy="5.2" r=".6" fill="#fff"/><circle cx="2.2" cy="7.9" r=".6" fill="#fff"/><circle cx="4.8" cy="7.9" r=".6" fill="#fff"/><circle cx="7.4" cy="7.9" r=".6" fill="#fff"/><circle cx="10" cy="7.9" r=".6" fill="#fff"/></svg></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
